@@ -51,6 +51,7 @@ from urllib.parse import urlsplit
 import yaml
 
 from execloc.dataset import load_verified, read_jsonl
+from execloc.image_setup import is_sphinx_dependency_setup
 from execloc.parse import count_exec_attempts, count_tokens, parse_locations
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -299,7 +300,23 @@ def _changed_python_paths(raw_diff: str) -> list[str]:
     return changed
 
 
-def trim_exec_history(env, base_commit: str) -> None:
+def _sphinx_setup_exception(env, base_commit: str, raw_diff: str, repo: str | None) -> bool:
+    """Permit only the official Sphinx dependency-only regular-file modification."""
+    if repo != "sphinx-doc/sphinx":
+        return False
+    fields = raw_diff.split("\0")
+    setup_headers = [fields[i] for i in range(0, len(fields) - 1, 2) if fields[i + 1] == "setup.py"]
+    if len(setup_headers) != 1 or not re.fullmatch(
+        r":100(?:644|755) 100(?:644|755) (?:[0-9a-f]{40}|[0-9a-f]{64}) (?:[0-9a-f]{40}|[0-9a-f]{64}) M",
+        setup_headers[0],
+    ):
+        return False
+    old = _sh(env, f"git show {base_commit}:setup.py")
+    new = _sh(env, "git show HEAD:setup.py")
+    return old["returncode"] == new["returncode"] == 0 and is_sphinx_dependency_setup(old["output"], new["output"])
+
+
+def trim_exec_history(env, base_commit: str, repo: str | None = None) -> None:
     """Make the exec image's git history match the static arm's.
 
     SWE-bench images hold the full upstream history, and HEAD may sit on a
@@ -309,7 +326,8 @@ def trim_exec_history(env, base_commit: str) -> None:
     all branches, tags, remotes, and reflogs. The agent then sees the base
     commit plus any setup commits, just as the static arm sees only the base
     commit. Stop if a setup commit changes Python contents, paths or file types,
-    because those can invalidate gold locations. A regular file's executable-bit
+    apart from an exact recognized Sphinx install_requires pin transformation.
+    That exception preserves all other file text and line positions. A regular file's executable-bit
     change with the same blob does not change source contents or line numbers.
     """
     b = base_commit
@@ -320,8 +338,11 @@ def trim_exec_history(env, base_commit: str) -> None:
     if check["returncode"] != 0:
         raise RunError(f"exec image HEAD does not descend from base commit {b}: {check['output'].strip()}")
     changed_py = _changed_python_paths(check["output"])
-    if changed_py:
+    approved_setup = changed_py == ["setup.py"] and _sphinx_setup_exception(env, b, check["output"], repo)
+    if changed_py and not approved_setup:
         raise RunError(f"exec image changes .py files after the base commit: {changed_py}")
+    if approved_setup:
+        print("Preflight: verified official Sphinx dependency-only setup.py pins; all other Python content unchanged.", file=sys.stderr)
     trim = _sh(env, (
         "set -e; git checkout -q --detach; "
         "git for-each-ref --format='%(refname)' | while read -r r; do git update-ref -d \"$r\"; done; "
@@ -347,9 +368,9 @@ def check_history(env, arm: str, base_commit: str) -> None:
         )
 
 
-def preflight(env, arm: str, base_commit: str) -> None:
+def preflight(env, arm: str, base_commit: str, repo: str | None = None) -> None:
     if arm == "exec":
-        trim_exec_history(env, base_commit)
+        trim_exec_history(env, base_commit, repo)
     check_history(env, arm, base_commit)
     out = env.execute({"command": "python --version || python3 --version"})
     has_python = out["returncode"] == 0
@@ -390,7 +411,7 @@ def run_instance(instance: dict, task: str, cfg: dict, endpoint: dict, traj_path
         env_cfg = environment_config(cfg, instance)
         ensure_image(env_cfg["image"], arm)
         env = get_environment(env_cfg)
-        preflight(env, arm, instance["base_commit"])
+        preflight(env, arm, instance["base_commit"], instance["repo"])
         model = get_model(config=model_config(cfg, endpoint))
         agent = LocalizationAgent(model, env, **cfg["agent"], output_path=traj_path)
         result = agent.run(task=task)
