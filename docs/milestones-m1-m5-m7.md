@@ -2,6 +2,8 @@
 
 Implementation validation on the Windows RTX 4090 machine, 2026-10-27.
 
+**Later completion:** the full paired 100-issue batch completed on October 30-31, 2026. See the [completed-study findings](4090-batch-findings.md) and [200 retained outcomes](../results/study-4090-complete-20261031-155220/). The pilot blockers and pending-run statements below describe the October 27 state, not the completed study's status.
+
 ## Implemented
 
 - M1: `uv run execloc doctor` reports pass/warn/fail for Python, architecture, workspace disk, Docker Linux connectivity, the local model endpoint, model availability, and exposed active context/revision. Checks are bounded and read-only; they do not load a model or download images. Warnings alone return zero.

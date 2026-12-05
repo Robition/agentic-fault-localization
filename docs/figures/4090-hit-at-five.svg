@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="324pt" viewBox="0 0 691.2 324" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Paired RTX 4090 localization Hit@5</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Paired RTX 4090 localization Hit@5</dc:title>
+    <dc:date>2026-12-04T18:05:56.040468</dc:date>
+    <dc:description>Static versus execution: file92%vs92%; function73.9%vs76.1%; lineoverlap67%vs77%.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 324
+L 691.2 324
+L 691.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 169.344 236.52
+L 649.728 236.52
+L 649.728 74.52
+L 169.344 74.52
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 169.344 236.52
+L 169.344 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2"/>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="169.344" y="252.877422" transform="rotate(-0 169.344 252.877422)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 259.982491 236.52
+L 259.982491 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="259.982491" y="252.877422" transform="rotate(-0 259.982491 252.877422)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 350.620981 236.52
+L 350.620981 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="350.620981" y="252.877422" transform="rotate(-0 350.620981 252.877422)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 441.259472 236.52
+L 441.259472 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="441.259472" y="252.877422" transform="rotate(-0 441.259472 252.877422)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 531.897962 236.52
+L 531.897962 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="531.897962" y="252.877422" transform="rotate(-0 531.897962 252.877422)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 622.536453 236.52
+L 622.536453 74.52
+" clip-path="url(#p098c3c15cc)" style="fill: none; stroke: #dddddd; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="622.536453" y="252.877422" transform="rotate(-0 622.536453 252.877422)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="409.536" y="267.878281" transform="rotate(-0 409.536 267.878281)">Gold-patch Hit@5 (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13"/>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.344" y="104.540816" transform="rotate(-0 161.344 104.540816)">File (n=100)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14"/>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.344" y="159.699141" transform="rotate(-0 161.344 159.699141)">Function (n=88)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15"/>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end" x="161.344" y="214.857465" transform="rotate(-0 161.344 214.857465)">Line overlap (n=100)</text>
+     </g>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="37.704391" y="155.52" transform="rotate(-90 37.704391 155.52)">Localization level</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 169.344 81.883636
+L 586.281057 81.883636
+L 586.281057 98.982717
+L 169.344 98.982717
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #82949f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 169.344 137.041961
+L 504.088425 137.041961
+L 504.088425 154.141042
+L 169.344 154.141042
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #82949f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 169.344 192.200286
+L 472.982943 192.200286
+L 472.982943 209.299367
+L 169.344 209.299367
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #82949f"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="592.281057" y="93.290599" transform="rotate(-0 592.281057 93.290599)">92.0%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="510.088425" y="148.448923" transform="rotate(-0 510.088425 148.448923)">73.9%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="478.982943" y="203.607248" transform="rotate(-0 478.982943 203.607248)">67.0%</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 169.344 101.740633
+L 586.281057 101.740633
+L 586.281057 118.839714
+L 169.344 118.839714
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #007f79"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 169.344 156.898958
+L 514.388254 156.898958
+L 514.388254 173.998039
+L 169.344 173.998039
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #007f79"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 169.344 212.057283
+L 518.302189 212.057283
+L 518.302189 229.156364
+L 169.344 229.156364
+z
+" clip-path="url(#p098c3c15cc)" style="fill: #007f79"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="592.281057" y="113.147596" transform="rotate(-0 592.281057 113.147596)">92.0%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="520.388254" y="168.30592" transform="rotate(-0 520.388254 168.30592)">76.1%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="524.302189" y="223.464245" transform="rotate(-0 524.302189 223.464245)">77.0%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start" x="169.344" y="44.52" transform="rotate(-0 169.344 44.52)">Localization within five candidates</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_9">
+     <path d="M 173.344 65.687656
+L 193.344 65.687656
+L 193.344 58.687656
+L 173.344 58.687656
+z
+" style="fill: #82949f"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="201.344" y="65.687656" transform="rotate(-0 201.344 65.687656)">Static</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 249.93775 65.687656
+L 269.93775 65.687656
+L 269.93775 58.687656
+L 249.93775 58.687656
+z
+" style="fill: #007f79"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="277.93775" y="65.687656" transform="rotate(-0 277.93775 65.687656)">Execution</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.28" y="293.22" transform="rotate(-0 17.28 293.22)">Source: paired RTX 4090 study, October 30-31, 2026. One run per arm on 100 frozen issues.</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.28" y="307.8" transform="rotate(-0 17.28 307.8)">Line hits measure interval overlap. Function scores exclude 12 issues without a gold function.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p098c3c15cc">
+   <rect x="169.344" y="74.52" width="480.384" height="162"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -2,6 +2,12 @@
 
 One local Devstral model and one mini-SWE-agent scaffold localize the same 100 frozen SWE-bench Verified issues in two arms. Static can read/search a read-only base checkout; execution uses the official instance image and its prepared Python environment. Each arm outputs up to five ranked file/function/line locations. The agents localize bugs rather than repair them.
 
+## Completed 100-issue study
+
+The paired RTX 4090 batch completed on October 30-31, 2026. Both arms achieved 92% file Hit@5. Execution increased gold-line-range overlap from 67% to 77%, with about 21% more recorded runtime and 1.7% more tokens. Function Hit@5 was 73.9% static versus 76.1% execution on the 88 applicable issues.
+
+See the [findings and limitations](docs/4090-batch-findings.md) for paired significance checks, interval-width caveats, issue examples, and recovery provenance. No accuracy comparison survived correction across nine tests. The [completed results](results/study-4090-complete-20261031-155220/) retain all 200 outcomes, including failures. Older pilot documents below describe their historical validation state.
+
 ## Prerequisites
 
 Install Git and [uv](https://docs.astral.sh/uv/getting-started/installation/). `uv sync --frozen` selects the project's Python 3.12 environment; keep the committed lockfile unchanged.
